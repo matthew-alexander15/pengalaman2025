@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZwRHGRH6k7h4YymCbFpy2JkHUHxt1-OMECw&s"); /* ganti sesuai nama gambar */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* container full layar & center */
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.judul{
+    position: relative;
+    background: rgba(230, 230, 230, 0.45); /* hitam transparan */
+    padding: 35px 50px;
+    border-radius: 14px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+/* Welcome to 2026 */
+#tulisanjudul1{
+    font-size: 26px;
+    margin-top: -10px;
+    margin-left: -10px;
+    margin-bottom: 10px;
+
+}
+
+/* subtitle */
+#tulisanjudul2{
+    font-size: 16px;
+    color: #151515;
+    font-weight: 300;
+}
+
+/**Halaman cerita**/
+.nominasi{
+     position: relative;
+    background: rgba(230, 230, 230, 0.45); /* hitam transparan */
+    padding: 35px 50px;
+    border-radius: 14px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(6px);
+}
